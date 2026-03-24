@@ -1,0 +1,4 @@
+# step2_import.py + step3_distill.py 依赖
+anthropic>=0.25.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
