@@ -1,4 +1,6 @@
-# zhihu-persona-bot
+# 知乎英灵殿 · Zhihu Valhalla
+
+英灵殿，是英雄灵魂聚集之地。这里，知乎作者的思想不会消逝——它们被蒸馏为 AI 人格，化身永不下线的 Discord 赛博分身。
 
 将任意知乎作者的文章蒸馏为 AI 人格档案，部署为 24h 在线的 Discord 赛博分身。
 
